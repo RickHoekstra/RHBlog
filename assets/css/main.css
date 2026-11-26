@@ -67,6 +67,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.02em; text-wrap: balance; }
 .brand { display: flex; align-items: center; gap: .65rem; font-weight: 700; color: var(--text); letter-spacing: -.01em; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
 .brand-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, #2563eb, #38bdf8); color: #fff; font-size: 1rem; }
+.brand-avatar { display: block; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--border); }
 .site-nav { display: flex; gap: .25rem; margin-left: auto; }
 .site-nav a { padding: .4rem .75rem; border-radius: 8px; color: var(--muted); font-size: .95rem; font-weight: 500; }
 .site-nav a:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
