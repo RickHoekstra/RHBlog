@@ -30,8 +30,8 @@ enableRobotsTXT = true
   # Leave a value empty ("") to hide that link.
   [params.social]
     github = "https://github.com/YOUR-USERNAME"
-    linkedin = "https://www.linkedin.com/in/YOUR-PROFILE"
-    email = ""
+    linkedin = "https://www.linkedin.com/in/rick-hoekstra/"
+    email = "info@sequna.net"
 
 [menus]
   [[menus.main]]
