@@ -42,6 +42,19 @@ jobs:
           HUGO_ENVIRONMENT: production
           TZ: Europe/Amsterdam
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      # security.txt tells security researchers how to reach you. It must carry
+      # an expiry date, so it is written here: every deployment renews it for a year.
+      - name: Write security.txt
+        run: |
+          mkdir -p public/.well-known
+          printf '%s\n' \
+            "Contact: https://rickhoekstra.com/contact/" \
+            "Expires: $(date -u -d '+1 year' +%Y-%m-%dT%H:%M:%SZ)" \
+            "Preferred-Languages: nl, en" \
+            "Canonical: https://rickhoekstra.com/.well-known/security.txt" \
+            > public/.well-known/security.txt
+      # Keep this action on v3: newer versions leave out folders that start
+      # with a dot, which would drop .well-known/security.txt.
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

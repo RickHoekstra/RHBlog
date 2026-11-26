@@ -1,6 +1,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+{{/* Security policy. Only on the published site, so the local preview (hugo server) keeps live reload.
+     Embedding something from another site (a YouTube video, an external script)? Add its address here. */}}
+{{ if hugo.IsProduction }}
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; object-src 'none'; base-uri 'self'; form-action 'self'">
+{{ end }}
+<meta name="referrer" content="same-origin">
 {{ $title := site.Title }}
 {{ if not .IsHome }}{{ $title = printf "%s | %s" .Title site.Title }}{{ end }}
 {{ $desc := .Description | default .Summary | plainify | truncate 160 | default site.Params.description }}
@@ -22,15 +28,8 @@
 {{ with site.Home.OutputFormats.Get "rss" }}
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">
 {{ end }}
-{{/* Set the theme before the page paints, to avoid a flash. */}}
-<script>
-(function () {
-  var mode = 'auto';
-  try { mode = localStorage.getItem('theme') || 'auto'; } catch (e) {}
-  var dark = mode === 'dark' || (mode === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  document.documentElement.dataset.mode = mode;
-})();
-</script>
+{{/* Sets the theme before the page paints, to avoid a flash. Kept in a file (not inline) so the security policy can forbid inline scripts. */}}
+{{ $init := resources.Get "js/theme-init.js" | minify | fingerprint }}
+<script src="{{ $init.RelPermalink }}"></script>
 {{ $css := slice (resources.Get "css/main.css") (resources.Get "css/syntax.css") | resources.Concat "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">

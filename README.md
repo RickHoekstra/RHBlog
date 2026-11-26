@@ -53,23 +53,25 @@ Als editor is [VS Code](https://code.visualstudio.com) (of het volledig open sou
 
 Vanaf nu wordt de site bij elke `git push` automatisch opnieuw gebouwd en gepubliceerd.
 
-## Eenmalig: je eigen domein koppelen
+## Eenmalig: je eigen domein koppelen (rickhoekstra.com)
 
-1. Vul bij **Settings > Pages > Custom domain** je domein in, bijvoorbeeld `www.jouwdomein.nl`, en klik op Save.
-2. Stel bij je domeinprovider deze DNS-records in:
+1. Vul bij **Settings > Pages > Custom domain** `rickhoekstra.com` in en klik op Save.
+2. Stel bij je domeinprovider deze DNS-records in. Verwijder bestaande A-, AAAA- of CNAME-records voor `@` en `www` die naar iets anders wijzen (bijvoorbeeld een parkeerpagina). Records voor e-mail (MX, TXT) laat je staan.
 
    | Type | Naam | Waarde |
    |---|---|---|
-   | CNAME | `www` | `JOUW-GEBRUIKERSNAAM.github.io` |
    | A | `@` | `185.199.108.153` |
    | A | `@` | `185.199.109.153` |
    | A | `@` | `185.199.110.153` |
    | A | `@` | `185.199.111.153` |
+   | CNAME | `www` | `JOUW-GEBRUIKERSNAAM.github.io` |
 
+   Door het CNAME-record stuurt GitHub `www.rickhoekstra.com` automatisch door naar `rickhoekstra.com`.
 3. Wacht tot GitHub de DNS-controle goedkeurt (meestal binnen een uur, soms tot 24 uur) en vink dan **Enforce HTTPS** aan. Het certificaat is gratis.
-4. Zet in `hugo.toml` bij `baseURL` je echte adres. De publicatie zelf gebruikt automatisch het adres uit de Pages-instellingen.
 
-Tip: verifieer je domein ook onder je GitHub-profiel (**Settings > Pages > Verified domains**), zodat niemand anders het kan claimen.
+In `hugo.toml` staat `baseURL` al op `https://rickhoekstra.com/`.
+
+Tip: verifieer je domein ook bij je GitHub-account (profielfoto > **Settings > Pages > Add a domain**), zodat niemand anders het kan claimen.
 
 ## Een artikel schrijven
 
@@ -123,3 +125,11 @@ Zet de nieuwe naam bij `categories` in een artikel, bijvoorbeeld `categories: ["
 - **Logo/favicon**: `static/favicon.svg`
 - **Tools-pagina**: blokken toevoegen in `data/tools.yaml`
 - **Hugo-versie voor publicatie**: `HUGO_VERSION` in `.github/workflows/deploy.yml`
+
+## Beveiliging
+
+- **Content-Security-Policy**: staat als meta-tag in `layouts/_partials/head.html`. De site laadt alleen eigen scripts en stijlen. Wil je iets van een andere site insluiten (bijvoorbeeld een YouTube-video), dan moet je dat adres daar toevoegen, anders blokkeert de browser het. Afbeeldingen via https van andere sites zijn wel toegestaan.
+- **Referrer**: andere websites zien niet vanaf welke pagina een bezoeker komt.
+- **security.txt**: wordt bij elke publicatie aangemaakt door `.github/workflows/deploy.yml` en is dan een jaar geldig. Publiceer dus minstens één keer per jaar. Het contactadres pas je in dat bestand aan.
+
+Headers zoals HSTS en X-Frame-Options en de TLS-instellingen bepaalt GitHub Pages; die zijn niet aan te passen.
