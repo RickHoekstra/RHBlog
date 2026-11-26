@@ -48,7 +48,7 @@ jobs:
         run: |
           mkdir -p public/.well-known
           printf '%s\n' \
-            "Contact: https://rickhoekstra.com/contact/" \
+            "Contact: https://rickhoekstra.com/about/" \
             "Expires: $(date -u -d '+1 year' +%Y-%m-%dT%H:%M:%SZ)" \
             "Preferred-Languages: nl, en" \
             "Canonical: https://rickhoekstra.com/.well-known/security.txt" \
