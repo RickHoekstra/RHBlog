@@ -1,41 +1,284 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T21:15:00Z",
+  "generatedAt": "2026-12-19T21:05:33.768Z",
   "title": "Design System: Rick Hoekstra",
   "extensions": {
     "colorMeta": {
-      "patch-cable-blue": { "role": "primary", "displayName": "Patch Cable Blue", "canonical": "#2563eb", "dark": "#5b9bff", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#bfdbfe", "#eff6ff"] },
-      "patch-cable-blue-deep": { "role": "primary", "displayName": "Patch Cable Blue Deep", "canonical": "#1d4ed8", "dark": "#84b4ff", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#bfdbfe", "#eff6ff"] },
-      "patch-cable-blue-wash": { "role": "primary", "displayName": "Patch Cable Blue Wash", "canonical": "#e8effd", "dark": "#14264a", "tonalRamp": ["#0f1d3a", "#14264a", "#1e3a6e", "#3b5ea8", "#7f9fd9", "#bccff3", "#e8effd", "#f5f8fe"] },
-      "paper-grey": { "role": "neutral", "displayName": "Paper Grey", "canonical": "#f6f8fb", "dark": "#0a0f1a", "tonalRamp": ["#0a0f1a", "#131a26", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#eef2f7", "#f6f8fb"] },
-      "sheet-white": { "role": "neutral", "displayName": "Sheet White", "canonical": "#ffffff", "dark": "#111827", "tonalRamp": ["#0a0f1a", "#111827", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#f6f8fb", "#ffffff"] },
-      "margin-grey": { "role": "neutral", "displayName": "Margin Grey", "canonical": "#eef2f7", "dark": "#182236", "tonalRamp": ["#0a0f1a", "#182236", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#eef2f7", "#f6f8fb"] },
-      "rule-line": { "role": "neutral", "displayName": "Rule Line", "canonical": "#dde3ec", "dark": "#243047", "tonalRamp": ["#0a0f1a", "#182236", "#243047", "#5a6577", "#94a1b8", "#c5cedb", "#dde3ec", "#f6f8fb"] },
-      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#131a26", "dark": "#e6ebf4", "tonalRamp": ["#131a26", "#243047", "#3a4659", "#5a6577", "#94a1b8", "#c5cedb", "#e6ebf4", "#f6f8fb"] },
-      "pencil": { "role": "neutral", "displayName": "Pencil", "canonical": "#5a6577", "dark": "#94a1b8", "tonalRamp": ["#131a26", "#243047", "#3a4659", "#5a6577", "#94a1b8", "#c5cedb", "#e6ebf4", "#f6f8fb"] },
-      "code-paper": { "role": "neutral", "displayName": "Code Paper", "canonical": "#f1f4f9", "dark": "#0d1424", "tonalRamp": ["#0d1424", "#131a26", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#f1f4f9", "#f8fafc"] },
-      "tip-green": { "role": "status", "displayName": "Tip Green", "canonical": "#15803d", "dark": "#16a34a", "tonalRamp": ["#052e16", "#14532d", "#15803d", "#16a34a", "#22c55e", "#4ade80", "#bbf7d0", "#f0fdf4"] },
-      "important-violet": { "role": "status", "displayName": "Important Violet", "canonical": "#9333ea", "dark": "#c084fc", "tonalRamp": ["#2e1065", "#581c87", "#7e22ce", "#9333ea", "#a855f7", "#c084fc", "#e9d5ff", "#faf5ff"] },
-      "warning-amber": { "role": "status", "displayName": "Warning Amber", "canonical": "#b45309", "dark": "#d97706", "tonalRamp": ["#451a03", "#78350f", "#b45309", "#d97706", "#f59e0b", "#fbbf24", "#fde68a", "#fffbeb"] },
-      "caution-red": { "role": "status", "displayName": "Caution Red", "canonical": "#dc2626", "dark": "#f87171", "tonalRamp": ["#450a0a", "#7f1d1d", "#b91c1c", "#dc2626", "#ef4444", "#f87171", "#fecaca", "#fef2f2"] }
+      "patch-cable-blue": {
+        "role": "primary",
+        "displayName": "Patch Cable Blue",
+        "canonical": "#2563eb",
+        "dark": "#5b9bff",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#bfdbfe",
+          "#eff6ff"
+        ]
+      },
+      "patch-cable-blue-deep": {
+        "role": "primary",
+        "displayName": "Patch Cable Blue Deep",
+        "canonical": "#1d4ed8",
+        "dark": "#84b4ff",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#bfdbfe",
+          "#eff6ff"
+        ]
+      },
+      "patch-cable-blue-wash": {
+        "role": "primary",
+        "displayName": "Patch Cable Blue Wash",
+        "canonical": "#e8effd",
+        "dark": "#14264a",
+        "tonalRamp": [
+          "#0f1d3a",
+          "#14264a",
+          "#1e3a6e",
+          "#3b5ea8",
+          "#7f9fd9",
+          "#bccff3",
+          "#e8effd",
+          "#f5f8fe"
+        ]
+      },
+      "paper-grey": {
+        "role": "neutral",
+        "displayName": "Paper Grey",
+        "canonical": "#f6f8fb",
+        "dark": "#0a0f1a",
+        "tonalRamp": [
+          "#0a0f1a",
+          "#131a26",
+          "#243047",
+          "#5a6577",
+          "#94a1b8",
+          "#dde3ec",
+          "#eef2f7",
+          "#f6f8fb"
+        ]
+      },
+      "sheet-white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "dark": "#111827",
+        "tonalRamp": [
+          "#0a0f1a",
+          "#111827",
+          "#243047",
+          "#5a6577",
+          "#94a1b8",
+          "#dde3ec",
+          "#f6f8fb",
+          "#ffffff"
+        ]
+      },
+      "margin-grey": {
+        "role": "neutral",
+        "displayName": "Margin Grey",
+        "canonical": "#eef2f7",
+        "dark": "#182236",
+        "tonalRamp": [
+          "#0a0f1a",
+          "#182236",
+          "#243047",
+          "#5a6577",
+          "#94a1b8",
+          "#dde3ec",
+          "#eef2f7",
+          "#f6f8fb"
+        ]
+      },
+      "rule-line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "#dde3ec",
+        "dark": "#243047",
+        "tonalRamp": [
+          "#0a0f1a",
+          "#182236",
+          "#243047",
+          "#5a6577",
+          "#94a1b8",
+          "#c5cedb",
+          "#dde3ec",
+          "#f6f8fb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#131a26",
+        "dark": "#e6ebf4",
+        "tonalRamp": [
+          "#131a26",
+          "#243047",
+          "#3a4659",
+          "#5a6577",
+          "#94a1b8",
+          "#c5cedb",
+          "#e6ebf4",
+          "#f6f8fb"
+        ]
+      },
+      "pencil": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "#5a6577",
+        "dark": "#94a1b8",
+        "tonalRamp": [
+          "#131a26",
+          "#243047",
+          "#3a4659",
+          "#5a6577",
+          "#94a1b8",
+          "#c5cedb",
+          "#e6ebf4",
+          "#f6f8fb"
+        ]
+      },
+      "code-paper": {
+        "role": "neutral",
+        "displayName": "Code Paper",
+        "canonical": "#f1f4f9",
+        "dark": "#0d1424",
+        "tonalRamp": [
+          "#0d1424",
+          "#131a26",
+          "#243047",
+          "#5a6577",
+          "#94a1b8",
+          "#dde3ec",
+          "#f1f4f9",
+          "#f8fafc"
+        ]
+      },
+      "tip-green": {
+        "role": "status",
+        "displayName": "Tip Green",
+        "canonical": "#15803d",
+        "dark": "#16a34a",
+        "tonalRamp": [
+          "#052e16",
+          "#14532d",
+          "#15803d",
+          "#16a34a",
+          "#22c55e",
+          "#4ade80",
+          "#bbf7d0",
+          "#f0fdf4"
+        ]
+      },
+      "important-violet": {
+        "role": "status",
+        "displayName": "Important Violet",
+        "canonical": "#9333ea",
+        "dark": "#c084fc",
+        "tonalRamp": [
+          "#2e1065",
+          "#581c87",
+          "#7e22ce",
+          "#9333ea",
+          "#a855f7",
+          "#c084fc",
+          "#e9d5ff",
+          "#faf5ff"
+        ]
+      },
+      "warning-amber": {
+        "role": "status",
+        "displayName": "Warning Amber",
+        "canonical": "#b45309",
+        "dark": "#d97706",
+        "tonalRamp": [
+          "#451a03",
+          "#78350f",
+          "#b45309",
+          "#d97706",
+          "#f59e0b",
+          "#fbbf24",
+          "#fde68a",
+          "#fffbeb"
+        ]
+      },
+      "caution-red": {
+        "role": "status",
+        "displayName": "Caution Red",
+        "canonical": "#dc2626",
+        "dark": "#f87171",
+        "tonalRamp": [
+          "#450a0a",
+          "#7f1d1d",
+          "#b91c1c",
+          "#dc2626",
+          "#ef4444",
+          "#f87171",
+          "#fecaca",
+          "#fef2f2"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Home hero heading only." },
-      "headline": { "displayName": "Headline", "purpose": "Article titles; page and featured titles are close siblings." },
-      "title": { "displayName": "Title", "purpose": "Article H2." },
-      "title-small": { "displayName": "Title Small", "purpose": "Card titles." },
-      "body": { "displayName": "Body", "purpose": "All running text, max 46rem column." },
-      "label": { "displayName": "Label", "purpose": "Uppercase blue eyebrow above page titles." },
-      "mono": { "displayName": "Mono", "purpose": "Code blocks and inline code." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Article titles; page and featured titles are close siblings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Article H2."
+      },
+      "title-small": {
+        "displayName": "Title Small",
+        "purpose": "Card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text, max 46rem column."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase blue eyebrow above page titles."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code blocks and inline code."
+      }
     },
     "shadows": [
-      { "name": "notebook-lift", "value": "0 1px 2px rgba(16, 24, 40, .05), 0 8px 24px rgba(16, 24, 40, .06)", "dark": "0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3)", "purpose": "Featured post at rest; cards on hover." }
+      {
+        "name": "notebook-lift",
+        "value": "0 1px 2px rgba(16, 24, 40, .05), 0 8px 24px rgba(16, 24, 40, .06)",
+        "dark": "0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3)",
+        "purpose": "Cards on hover (topic, tag and tools pages). The homepage has no shadows."
+      }
     ],
     "motion": [
-      { "name": "hover-standard", "value": "0.15s ease", "purpose": "Card lift (translateY(-3px)), shadow and border color; copy button fade. Disabled under prefers-reduced-motion." }
+      {
+        "name": "hover-standard",
+        "value": "0.15s ease",
+        "purpose": "Card lift (translateY(-3px)), shadow and border color; copy button fade. Disabled under prefers-reduced-motion."
+      }
     ],
     "breakpoints": [
-      { "name": "nav-collapse", "value": "820px" }
+      {
+        "name": "nav-collapse",
+        "value": "820px"
+      }
     ]
   },
   "components": [
@@ -108,6 +351,22 @@
       "description": "Full-width search field.",
       "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Search posts\">",
       "css": ".ds-search { width: 100%; padding: .9rem 1.1rem; font: 1.0625rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #131a26; background: #ffffff; border: 1px solid #dde3ec; border-radius: 12px; } .ds-search:hover { border-color: #94a1b8; } .ds-search:focus-visible, .ds-search:focus { outline: 2px solid #2563eb; outline-offset: 0; border-color: #2563eb; }"
+    },
+    {
+      "name": "Home Search",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Search field under the homepage tagline with a / key hint and a quiet Search button.",
+      "html": "<form class=\"ds-hs\" action=\"#\" role=\"search\"><div class=\"ds-hs-field\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input class=\"ds-hs-input\" type=\"search\" placeholder=\"Search posts\" aria-label=\"Search posts\"><kbd>/</kbd></div><button class=\"ds-hs-btn\" type=\"submit\">Search</button></form>",
+      "css": ".ds-hs { display: flex; gap: .5rem; max-width: 36rem; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-hs-field { position: relative; flex: 1; } .ds-hs-field svg { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #5a6577; pointer-events: none; } .ds-hs-input { width: 100%; box-sizing: border-box; padding: .9rem 2.75rem; font: 1.0625rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #131a26; background: #ffffff; border: 1px solid #dde3ec; border-radius: 12px; } .ds-hs-input:hover { border-color: #94a1b8; } .ds-hs-input:focus { outline: 2px solid #2563eb; outline-offset: 0; border-color: #2563eb; } .ds-hs kbd { position: absolute; right: .8rem; top: 50%; transform: translateY(-50%); padding: .05rem .45rem; font: 600 .8rem ui-monospace, Consolas, monospace; color: #5a6577; background: #f6f8fb; border: 1px solid #dde3ec; border-bottom-width: 2px; border-radius: 6px; pointer-events: none; transition: opacity .15s; } .ds-hs-input:focus ~ kbd, .ds-hs-input:not(:placeholder-shown) ~ kbd { opacity: 0; } .ds-hs-btn { padding: .55rem 1.1rem; border: 1px solid #dde3ec; border-radius: 10px; background: #ffffff; color: #131a26; font: 600 .95rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; cursor: pointer; } .ds-hs-btn:hover { border-color: #2563eb; color: #2563eb; } .ds-hs-btn:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-hs-btn:active { background: #eef2f7; }"
+    },
+    {
+      "name": "Post List",
+      "kind": "custom",
+      "refersTo": "post-row",
+      "description": "Ruled homepage list: date column, title with category tag, one-line summary.",
+      "html": "<ul class=\"ds-pl\"><li class=\"ds-pl-row\"><time class=\"ds-pl-date\">12 Nov 2026</time><div><div class=\"ds-pl-head\"><h3 class=\"ds-pl-title\"><a href=\"#\">Getting started with Microsoft Graph PowerShell</a></h3><a class=\"ds-pl-cat\" href=\"#\">M365</a></div><p class=\"ds-pl-sum\">Install the Microsoft Graph PowerShell module, sign in with only the permissions you need and run your first query.</p></div></li><li class=\"ds-pl-row\"><time class=\"ds-pl-date\">8 Nov 2026</time><div><div class=\"ds-pl-head\"><h3 class=\"ds-pl-title\"><a href=\"#\">A simple VLAN plan for a small office on UniFi</a></h3><a class=\"ds-pl-cat\" href=\"#\">UniFi</a></div><p class=\"ds-pl-sum\">A starting point for splitting a small office network into separate networks for staff, guests, voice and IoT.</p></div></li></ul>",
+      "css": ".ds-pl { list-style: none; margin: 0; padding: 0; max-width: 52rem; border-top: 1px solid #dde3ec; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-pl-row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); column-gap: 1.5rem; align-items: baseline; padding-block: 1.1rem; border-bottom: 1px solid #dde3ec; } .ds-pl-date { color: #5a6577; font-size: .875rem; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-pl-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .75rem; } .ds-pl-title { margin: 0; font-size: 1.1rem; line-height: 1.35; letter-spacing: -.01em; } .ds-pl-title a { color: #131a26; text-decoration: none; } .ds-pl-title a:hover { color: #2563eb; } .ds-pl-title a:focus-visible, .ds-pl-cat:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; border-radius: 4px; } .ds-pl-cat { padding: .15rem .6rem; border-radius: 6px; background: #e8effd; color: #1d4ed8; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; } .ds-pl-cat:hover { background: #2563eb; color: #fff; } .ds-pl-cat:active { background: #1d4ed8; color: #fff; } .ds-pl-sum { margin: .25rem 0 0; color: #5a6577; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }"
     }
   ],
   "narrative": {
@@ -121,24 +380,42 @@
       "Light and dark themes with equal care."
     ],
     "rules": [
-      { "name": "The One Pen Rule", "body": "Patch Cable Blue is the only accent. Callout colors live inside callouts and nowhere else; no second brand color.", "section": "colors" },
-      { "name": "The Twin Theme Rule", "body": "Every color has a hand-tuned dark counterpart defined under `[data-theme=\"dark\"]`. Never add a color to `:root` without its dark value. Text on solid blue is white in light mode and near-black navy (#06122b) in dark mode.", "section": "colors" },
-      { "name": "The Native Voice Rule", "body": "No web fonts. Any typeface change must be self-hosted and justified, because the strict Content-Security-Policy and the no-third-party commitment forbid font CDNs.", "section": "typography" },
-      { "name": "The Earned Shadow Rule", "body": "Borders and tone do the structural work. A shadow means \"this is the lead item\" or \"you're pointing at this\", never plain decoration. Don't add shadows to static surfaces.", "section": "elevation" }
+      {
+        "name": "The One Pen Rule",
+        "body": "Patch Cable Blue is the only accent. Callout colors live inside callouts and nowhere else; no second brand color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Twin Theme Rule",
+        "body": "Every color has a hand-tuned dark counterpart defined under `[data-theme=\"dark\"]`. Never add a color to `:root` without its dark value. Text on solid blue is white in light mode and near-black navy (#06122b) in dark mode.",
+        "section": "colors"
+      },
+      {
+        "name": "The Native Voice Rule",
+        "body": "No web fonts. Any typeface change must be self-hosted and justified, because the strict Content-Security-Policy and the no-third-party commitment forbid font CDNs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Earned Shadow Rule",
+        "body": "Borders and tone do the structural work. A shadow means \"you're pointing at this\", never plain decoration. Don't add shadows to static surfaces.",
+        "section": "elevation"
+      }
     ],
     "dos": [
       "Do use Patch Cable Blue (#2563eb light, #5b9bff dark) for every interactive and current state, and nothing else.",
       "Do define a dark value for every new color under `[data-theme=\"dark\"]`.",
       "Do separate surfaces with a 1px Rule Line border and the Paper Grey to Sheet White tonal step.",
       "Do keep reading content within the 46rem column and code and tables horizontally scrollable.",
-      "Do reuse the radius ladder (6, 8, 10, 14, 18px, pill) by element size.",
+      "Do reuse the radius ladder (6, 8, 10, 12, 14px, pill) by element size.",
+      "Do give every tap target at least 44px under 820px, with min-height or an invisible hit area when the visible mark stays small.",
       "Do keep the `:focus-visible` ring (2px Patch Cable Blue, 2px offset) on everything interactive.",
       "Do honor `prefers-reduced-motion`: no lift, no smooth scroll."
     ],
     "donts": [
       "Don't load web fonts, icon packages or any third-party asset; the CSP blocks them and the product forbids them.",
       "Don't introduce a second accent or use callout colors outside callouts.",
-      "Don't add shadows to static surfaces; Notebook Lift is reserved for the featured post and card hover.",
+      "Don't add shadows to static surfaces; Notebook Lift is reserved for card hover.",
+      "Don't bring covers or generated tiles back to the homepage; it is a list to scan, not a showcase.",
       "Don't add filled, attention-grabbing CTA buttons; actions stay quiet and outlined.",
       "Don't replace the avatar/logo mark in the header."
     ]
