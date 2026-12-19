@@ -122,7 +122,7 @@ Zet de nieuwe naam bij `categories` in een artikel, bijvoorbeeld `categories: ["
 
 - **Naam, tagline, bio, social links, menu**: `hugo.toml`
 - **Accentkleur**: `--accent` bovenaan `assets/css/main.css` (apart voor licht en donker)
-- **Logo/favicon**: `static/favicon.svg`
+- **Logo/favicon**: `static/avatar.png` (logo in de header), `static/favicon.ico`, `static/favicon-96x96.png` en `static/apple-touch-icon.png`
 - **Tools-pagina**: blokken toevoegen in `data/tools.yaml`
 - **Hugo-versie voor publicatie**: `HUGO_VERSION` in `.github/workflows/deploy.yml`
 
