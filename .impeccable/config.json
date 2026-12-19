@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "assets/css/main.css"
+        ],
+        "createdAt": "2026-12-19T20:58:02.999Z",
+        "reason": "Callout left bar kept on purpose: owner decided to keep it (2026-12-19)"
+      }
+    ]
+  }
+}
