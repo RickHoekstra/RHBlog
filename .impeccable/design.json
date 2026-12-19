@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T21:15:00Z",
+  "title": "Design System: Rick Hoekstra",
+  "extensions": {
+    "colorMeta": {
+      "patch-cable-blue": { "role": "primary", "displayName": "Patch Cable Blue", "canonical": "#2563eb", "dark": "#5b9bff", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#bfdbfe", "#eff6ff"] },
+      "patch-cable-blue-deep": { "role": "primary", "displayName": "Patch Cable Blue Deep", "canonical": "#1d4ed8", "dark": "#84b4ff", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#bfdbfe", "#eff6ff"] },
+      "patch-cable-blue-wash": { "role": "primary", "displayName": "Patch Cable Blue Wash", "canonical": "#e8effd", "dark": "#14264a", "tonalRamp": ["#0f1d3a", "#14264a", "#1e3a6e", "#3b5ea8", "#7f9fd9", "#bccff3", "#e8effd", "#f5f8fe"] },
+      "paper-grey": { "role": "neutral", "displayName": "Paper Grey", "canonical": "#f6f8fb", "dark": "#0a0f1a", "tonalRamp": ["#0a0f1a", "#131a26", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#eef2f7", "#f6f8fb"] },
+      "sheet-white": { "role": "neutral", "displayName": "Sheet White", "canonical": "#ffffff", "dark": "#111827", "tonalRamp": ["#0a0f1a", "#111827", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#f6f8fb", "#ffffff"] },
+      "margin-grey": { "role": "neutral", "displayName": "Margin Grey", "canonical": "#eef2f7", "dark": "#182236", "tonalRamp": ["#0a0f1a", "#182236", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#eef2f7", "#f6f8fb"] },
+      "rule-line": { "role": "neutral", "displayName": "Rule Line", "canonical": "#dde3ec", "dark": "#243047", "tonalRamp": ["#0a0f1a", "#182236", "#243047", "#5a6577", "#94a1b8", "#c5cedb", "#dde3ec", "#f6f8fb"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#131a26", "dark": "#e6ebf4", "tonalRamp": ["#131a26", "#243047", "#3a4659", "#5a6577", "#94a1b8", "#c5cedb", "#e6ebf4", "#f6f8fb"] },
+      "pencil": { "role": "neutral", "displayName": "Pencil", "canonical": "#5a6577", "dark": "#94a1b8", "tonalRamp": ["#131a26", "#243047", "#3a4659", "#5a6577", "#94a1b8", "#c5cedb", "#e6ebf4", "#f6f8fb"] },
+      "code-paper": { "role": "neutral", "displayName": "Code Paper", "canonical": "#f1f4f9", "dark": "#0d1424", "tonalRamp": ["#0d1424", "#131a26", "#243047", "#5a6577", "#94a1b8", "#dde3ec", "#f1f4f9", "#f8fafc"] },
+      "tip-green": { "role": "status", "displayName": "Tip Green", "canonical": "#15803d", "dark": "#16a34a", "tonalRamp": ["#052e16", "#14532d", "#15803d", "#16a34a", "#22c55e", "#4ade80", "#bbf7d0", "#f0fdf4"] },
+      "important-violet": { "role": "status", "displayName": "Important Violet", "canonical": "#9333ea", "dark": "#c084fc", "tonalRamp": ["#2e1065", "#581c87", "#7e22ce", "#9333ea", "#a855f7", "#c084fc", "#e9d5ff", "#faf5ff"] },
+      "warning-amber": { "role": "status", "displayName": "Warning Amber", "canonical": "#b45309", "dark": "#d97706", "tonalRamp": ["#451a03", "#78350f", "#b45309", "#d97706", "#f59e0b", "#fbbf24", "#fde68a", "#fffbeb"] },
+      "caution-red": { "role": "status", "displayName": "Caution Red", "canonical": "#dc2626", "dark": "#f87171", "tonalRamp": ["#450a0a", "#7f1d1d", "#b91c1c", "#dc2626", "#ef4444", "#f87171", "#fecaca", "#fef2f2"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Home hero heading only." },
+      "headline": { "displayName": "Headline", "purpose": "Article titles; page and featured titles are close siblings." },
+      "title": { "displayName": "Title", "purpose": "Article H2." },
+      "title-small": { "displayName": "Title Small", "purpose": "Card titles." },
+      "body": { "displayName": "Body", "purpose": "All running text, max 46rem column." },
+      "label": { "displayName": "Label", "purpose": "Uppercase blue eyebrow above page titles." },
+      "mono": { "displayName": "Mono", "purpose": "Code blocks and inline code." }
+    },
+    "shadows": [
+      { "name": "notebook-lift", "value": "0 1px 2px rgba(16, 24, 40, .05), 0 8px 24px rgba(16, 24, 40, .06)", "dark": "0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3)", "purpose": "Featured post at rest; cards on hover." }
+    ],
+    "motion": [
+      { "name": "hover-standard", "value": "0.15s ease", "purpose": "Card lift (translateY(-3px)), shadow and border color; copy button fade. Disabled under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "nav-collapse", "value": "820px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Quiet outlined action for pagination and secondary links.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Older &rarr;</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem 1.1rem; border: 1px solid #dde3ec; border-radius: 10px; background: #ffffff; color: #131a26; font: 600 .95rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-decoration: none; white-space: nowrap; } .ds-btn:hover { border-color: #2563eb; color: #2563eb; } .ds-btn:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-btn:active { background: #eef2f7; }"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "description": "Theme toggle and mobile nav toggle.",
+      "html": "<button class=\"ds-icon-btn\" aria-label=\"Toggle theme\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z\"/></svg></button>",
+      "css": ".ds-icon-btn { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 10px; background: none; color: #5a6577; cursor: pointer; } .ds-icon-btn:hover { color: #131a26; background: #eef2f7; } .ds-icon-btn:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-icon-btn:active { background: #dde3ec; }"
+    },
+    {
+      "name": "Topic Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Pill topic filter with count; active state is solid blue.",
+      "html": "<div style=\"display:flex;gap:.5rem\"><a class=\"ds-chip ds-chip-active\" href=\"#\">All <span class=\"ds-count\">12</span></a><a class=\"ds-chip\" href=\"#\">UniFi <span class=\"ds-count\">4</span></a></div>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .9rem; border: 1px solid #dde3ec; border-radius: 999px; background: #ffffff; color: #131a26; font: 500 .9rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-decoration: none; } .ds-chip:hover { border-color: #2563eb; color: #2563eb; } .ds-chip:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-chip:active { background: #e8effd; } .ds-chip-active, .ds-chip-active:hover { background: #2563eb; border-color: #2563eb; color: #fff; } .ds-count { font-size: .78rem; opacity: .7; }"
+    },
+    {
+      "name": "Category Tag",
+      "kind": "chip",
+      "refersTo": "category-tag",
+      "description": "Small uppercase category label above card and post titles.",
+      "html": "<a class=\"ds-cat\" href=\"#\">3CX</a>",
+      "css": ".ds-cat { display: inline-block; padding: .15rem .6rem; border-radius: 6px; background: #e8effd; color: #1d4ed8; font: 700 .75rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; } .ds-cat:hover { background: #2563eb; color: #fff; } .ds-cat:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-cat:active { background: #1d4ed8; color: #fff; }"
+    },
+    {
+      "name": "Post Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Post card with generated cover placeholder, category tag, title, summary and meta.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-cover\"><span>UniFi</span></div><div class=\"ds-card-body\"><p><span class=\"ds-card-cat\">UniFi</span></p><h3><a href=\"#\">A simple VLAN plan for a small office on UniFi</a></h3><p class=\"ds-summary\">A starting point for splitting a small office network into separate networks.</p><p class=\"ds-meta\">8 Nov 2026 · 2 min read</p></div></article>",
+      "css": ".ds-card { display: flex; flex-direction: column; width: 320px; background: #ffffff; border: 1px solid #dde3ec; border-radius: 14px; overflow: hidden; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #131a26; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; } .ds-card:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgba(16,24,40,.05), 0 8px 24px rgba(16,24,40,.06); border-color: color-mix(in srgb, #2563eb 45%, #dde3ec); } .ds-card:focus-within { border-color: #2563eb; } .ds-cover { aspect-ratio: 16/9; display: grid; place-items: center; background: radial-gradient(circle at 20% 15%, rgba(56,189,248,.55), transparent 55%), linear-gradient(135deg, #1e3a8a, #2563eb 55%, #0ea5e9); } .ds-cover span { color: #fff; font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; text-shadow: 0 2px 12px rgba(0,0,0,.25); } .ds-card-body { padding: 1.25rem; } .ds-card-body p { margin: 0; } .ds-card-cat { padding: .15rem .6rem; border-radius: 6px; background: #e8effd; color: #1d4ed8; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; } .ds-card h3 { margin: .6rem 0 .5rem; font-size: 1.15rem; line-height: 1.2; letter-spacing: -.02em; } .ds-card h3 a { color: #131a26; text-decoration: none; } .ds-card h3 a:hover { color: #2563eb; } .ds-card h3 a:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; border-radius: 4px; } .ds-summary { color: #5a6577; font-size: .95rem; margin-bottom: 1rem !important; } .ds-meta { color: #5a6577; font-size: .875rem; } @media (prefers-reduced-motion: reduce) { .ds-card { transition: none; } .ds-card:hover { transform: none; } }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header nav links; active and hover use Margin Grey fill.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-active\" href=\"#\">Blog</a><a href=\"#\">Topics</a><a href=\"#\">Tools</a><a href=\"#\">About</a></nav>",
+      "css": ".ds-nav { display: flex; gap: .25rem; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-nav a { padding: .4rem .75rem; border-radius: 8px; color: #5a6577; font-size: .95rem; font-weight: 500; text-decoration: none; } .ds-nav a:hover, .ds-nav a.ds-active { color: #131a26; background: #eef2f7; } .ds-nav a:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-nav a:active { background: #dde3ec; }"
+    },
+    {
+      "name": "Code Block",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Code block with hover-revealed copy button.",
+      "html": "<div class=\"ds-code\"><pre><code>Connect-MgGraph -Scopes \"User.Read.All\"</code></pre><button class=\"ds-copy\">Copy</button></div>",
+      "css": ".ds-code { position: relative; } .ds-code pre { margin: 0; padding: 1rem 1.25rem; overflow-x: auto; font: .9rem/1.55 ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, monospace; color: #131a26; background: #f1f4f9; border: 1px solid #dde3ec; border-radius: 10px; } .ds-copy { position: absolute; top: .5rem; right: .5rem; padding: .2rem .6rem; font: 600 .75rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #5a6577; background: #ffffff; border: 1px solid #dde3ec; border-radius: 6px; cursor: pointer; opacity: 0; transition: opacity .15s; } .ds-code:hover .ds-copy, .ds-copy:focus-visible { opacity: 1; } .ds-copy:hover { color: #2563eb; border-color: #2563eb; } .ds-copy:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } .ds-copy:active { background: #eef2f7; }"
+    },
+    {
+      "name": "Callout",
+      "kind": "custom",
+      "description": "GitHub-style alert; left bar and title take the alert color.",
+      "html": "<div class=\"ds-alert ds-alert-warning\"><p class=\"ds-alert-title\">Warning</p><p>Test firewall changes while you are on site or have a second way in.</p></div>",
+      "css": ".ds-alert { --a: #2563eb; padding: .9rem 1.25rem; border: 1px solid #dde3ec; border-left: 4px solid var(--a); border-radius: 10px; background: #ffffff; color: #131a26; font: 1.0625rem/1.65 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-alert p { margin: 0; } .ds-alert p + p { margin-top: .5em; } .ds-alert-title { font-weight: 700; color: var(--a); } .ds-alert-warning { --a: #b45309; }"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Full-width search field.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Search posts\">",
+      "css": ".ds-search { width: 100%; padding: .9rem 1.1rem; font: 1.0625rem system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #131a26; background: #ffffff; border: 1px solid #dde3ec; border-radius: 12px; } .ds-search:hover { border-color: #94a1b8; } .ds-search:focus-visible, .ds-search:focus { outline: 2px solid #2563eb; outline-offset: 0; border-color: #2563eb; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Notebook",
+    "overview": "The site is a tidy engineer's notebook carried from job to job. Its pages are calm, light sheets on a cool grey desk, written in the reader's own system font, with one blue pen used for everything that matters: links, active states, the category you're in. Nothing is decorative for its own sake. The look exists so a reader who arrives mid-problem can find the command, the table or the checklist step, copy it and leave.\n\nThe notebook is practical before it is pretty. Ruled lines (1px borders) separate things; tonal sheets (white on grey, or slate on near-black in dark mode) give structure; shadows are rare and earned. Code blocks, tables and callouts are first-class content, not afterthoughts. Every piece is self-hosted: no web fonts, no icon packages, no third-party scripts, so the page loads like a local file.\n\nThe same notebook works at night. Dark mode is a full counterpart with its own tuned values, not an inverted filter, and the reader can pick light, dark or auto.",
+    "keyCharacteristics": [
+      "One accent (Patch Cable Blue) carrying all emphasis; neutrals do the rest.",
+      "System font stack for text, system mono for code: native, fast, nothing to download.",
+      "Bordered sheets with gentle radii; depth by tone first, shadow second.",
+      "Content-first reading column (46rem) inside a 1120px frame.",
+      "Light and dark themes with equal care."
+    ],
+    "rules": [
+      { "name": "The One Pen Rule", "body": "Patch Cable Blue is the only accent. Callout colors live inside callouts and nowhere else; no second brand color.", "section": "colors" },
+      { "name": "The Twin Theme Rule", "body": "Every color has a hand-tuned dark counterpart defined under `[data-theme=\"dark\"]`. Never add a color to `:root` without its dark value. Text on solid blue is white in light mode and near-black navy (#06122b) in dark mode.", "section": "colors" },
+      { "name": "The Native Voice Rule", "body": "No web fonts. Any typeface change must be self-hosted and justified, because the strict Content-Security-Policy and the no-third-party commitment forbid font CDNs.", "section": "typography" },
+      { "name": "The Earned Shadow Rule", "body": "Borders and tone do the structural work. A shadow means \"this is the lead item\" or \"you're pointing at this\", never plain decoration. Don't add shadows to static surfaces.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use Patch Cable Blue (#2563eb light, #5b9bff dark) for every interactive and current state, and nothing else.",
+      "Do define a dark value for every new color under `[data-theme=\"dark\"]`.",
+      "Do separate surfaces with a 1px Rule Line border and the Paper Grey to Sheet White tonal step.",
+      "Do keep reading content within the 46rem column and code and tables horizontally scrollable.",
+      "Do reuse the radius ladder (6, 8, 10, 14, 18px, pill) by element size.",
+      "Do keep the `:focus-visible` ring (2px Patch Cable Blue, 2px offset) on everything interactive.",
+      "Do honor `prefers-reduced-motion`: no lift, no smooth scroll."
+    ],
+    "donts": [
+      "Don't load web fonts, icon packages or any third-party asset; the CSP blocks them and the product forbids them.",
+      "Don't introduce a second accent or use callout colors outside callouts.",
+      "Don't add shadows to static surfaces; Notebook Lift is reserved for the featured post and card hover.",
+      "Don't add filled, attention-grabbing CTA buttons; actions stay quiet and outlined.",
+      "Don't replace the avatar/logo mark in the header."
+    ]
+  }
+}
